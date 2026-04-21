@@ -51,12 +51,6 @@ As a result, findings should be interpreted with caution, especially when consid
 ## Project Notebook
 https://www.kaggle.com/code/amrkabbary/cybersecurity-attacks-exploratory-data-analysis
 
----
-
-## Purpose
-This project was built as part of my data analytics portfolio to demonstrate:
-- Exploratory analysis of cybersecurity data
-- Pattern detection in structured logs
 - Interpretation of security system behavior
 - Ability to translate raw data into insights
 
