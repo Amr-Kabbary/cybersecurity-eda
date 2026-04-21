@@ -51,7 +51,3 @@ As a result, findings should be interpreted with caution, especially when consid
 ## Project Notebook
 https://www.kaggle.com/code/amrkabbary/cybersecurity-attacks-exploratory-data-analysis
 
-- Interpretation of security system behavior
-- Ability to translate raw data into insights
-
----
